@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SorochanRGZVar19")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+9437632da5523702532267383ff6e59b080dc0fe")]
 [assembly: System.Reflection.AssemblyProductAttribute("SorochanRGZVar19")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SorochanRGZVar19")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
