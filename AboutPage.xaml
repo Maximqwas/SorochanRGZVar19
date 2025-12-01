@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SorochanRGZVar19.AboutPage"
+             Title="Про розробника">
+    <VerticalStackLayout Padding="20" Spacing="10" VerticalOptions="Center">
+        <Label Text="РГЗ з курсу ПЗМП" FontSize="20" HorizontalOptions="Center"/>
+        <Label Text="Варіант №19" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center"/>
+        <Label Text="Виконав: Студент Сорочан Максим КН42" HorizontalOptions="Center"/>
+        <Label Text="Одеса - 2025" HorizontalOptions="Center" TextColor="Gray"/>
+    </VerticalStackLayout>
+</ContentPage>

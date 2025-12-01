@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SorochanRGZVar19.MainPage"
+             Title="Конвертер відстані">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            
+            <Label Text="Конвертація відстані" 
+                   FontSize="24" 
+                   HorizontalOptions="Center" 
+                   FontAttributes="Bold"/>
+
+            <Label Text="Введіть значення:" />
+                 <Entry Text="{Binding InputValue, Mode=TwoWay, StringFormat='{0:F4}'}" 
+                     Keyboard="Numeric" 
+                     Placeholder="0.00" />
+
+            <Label Text="З якої одиниці:" />
+                <Picker ItemsSource="{Binding Units}" 
+                    SelectedItem="{Binding SelectedInputUnit, Mode=TwoWay}"
+                    ItemDisplayBinding="{Binding Name}" />
+
+            <Label Text="В яку одиницю:" />
+                <Picker ItemsSource="{Binding Units}" 
+                    SelectedItem="{Binding SelectedOutputUnit, Mode=TwoWay}"
+                    ItemDisplayBinding="{Binding Name}" />
+
+            <Border BackgroundColor="#E0E0E0" Padding="10" Margin="0,20,0,0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="8" />
+                </Border.StrokeShape>
+                <VerticalStackLayout>
+                    <Label Text="Результат:" FontAttributes="Bold"/>
+                    <Label Text="{Binding ResultValue, StringFormat='{0:F4}'}" 
+                           FontSize="30" 
+                           TextColor="DarkBlue"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <BoxView HeightRequest="1" Color="Gray" Margin="0,20"/>
+
+            <Button Text="Про розробника" 
+                    Clicked="OnAboutClicked"
+                    BackgroundColor="Teal"/>
+            
+            <Button Text="Інструкція" 
+                    Clicked="OnHelpClicked"
+                    BackgroundColor="Orange"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
