@@ -7,7 +7,7 @@ namespace SorochanRGZVar19
 {
     public class ConverterViewModel : INotifyPropertyChanged
     {
-        private double _inputValue;
+        private string _inputValue = "";
         private double _resultValue;
         private UnitModel? _selectedInputUnit;
         private UnitModel? _selectedOutputUnit;
@@ -31,10 +31,10 @@ namespace SorochanRGZVar19
 
             SelectedInputUnit = Units[0];
             SelectedOutputUnit = Units[1];
-            InputValue = 1;
+            //InputValue = 1;
         }
 
-        public double InputValue
+        public string  InputValue
         {
             get => _inputValue;
             set
@@ -90,10 +90,18 @@ namespace SorochanRGZVar19
         {
             if (SelectedInputUnit != null && SelectedOutputUnit != null)
             {
-                double valueInMeters = InputValue * SelectedInputUnit.Coefficient;
-                ResultValue = valueInMeters / SelectedOutputUnit.Coefficient;
+                if (double.TryParse(InputValue, out double val))
+                {
+                    double valueInMeters = val * SelectedInputUnit.Coefficient;
+                    ResultValue = valueInMeters / SelectedOutputUnit.Coefficient;
+                }
+                else
+                {
+                    ResultValue = 0;
+                }
             }
         }
+
 
         public void OnPropertyChanged([CallerMemberName] string prop = "")
         {
